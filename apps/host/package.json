@@ -1,0 +1,24 @@
+{
+	"name": "host",
+	"version": "1.0.0",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"build": "rsbuild build",
+		"dev": "rsbuild",
+		"preview": "rsbuild preview"
+	},
+	"dependencies": {
+		"@module-federation/enhanced": "^2.5.0",
+		"react": "^19.2.6",
+		"react-dom": "^19.2.6"
+	},
+	"devDependencies": {
+		"@module-federation/rsbuild-plugin": "^2.5.0",
+		"@rsbuild/core": "^2.0.6",
+		"@rsbuild/plugin-react": "^2.0.0",
+		"@types/react": "^19.2.14",
+		"@types/react-dom": "^19.2.3",
+		"typescript": "^6.0.3"
+	}
+}
